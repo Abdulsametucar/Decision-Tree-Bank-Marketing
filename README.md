@@ -30,7 +30,7 @@ Veri seti UCI Machine Learning Repository'den alınmış olup **45,211 kayıt** 
 
 ## 🎥 Proje Videosu
 
-Projenin detaylı anlatımını, kod incelemesini ve model sonuçlarını içeren videoya [buradan](YOUTUBE_LINK_EKLENECEK) ulaşabilirsiniz.
+Projenin detaylı anlatımını, kod incelemesini ve model sonuçlarını içeren videoya [buradan](https://youtu.be/5dtcdfozrVI) ulaşabilirsiniz.
 
 ---
 
